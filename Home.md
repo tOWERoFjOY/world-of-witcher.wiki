@@ -1,3 +1,3 @@
-# __Welcome to the world-of-witcher wiki!__
+# _Welcome to the world-of-witcher wiki!_
 
 
