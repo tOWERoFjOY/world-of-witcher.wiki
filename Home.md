@@ -2,7 +2,7 @@
 
 [Collection Introduction](https://github.com/tOWERoFjOY/world-of-witcher/blob/master/WoW%20Introduction.docx)
 
-[Potential Audience](https://github.com/tOWERoFjOY/world-of-witcher/blob/master/WoW%20Audience.docx)
+[Potential Audience](Potential-Audience)
 
 [Schema Information](https://github.com/tOWERoFjOY/world-of-witcher/blob/master/WoW%20Schema%20and%20Controlled%20Vocab.docx)
 
