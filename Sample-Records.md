@@ -8,6 +8,19 @@ Below is a sampling of metadata records of what you can expect to find in the co
 
 [Metadata for Ciri's sword, Zirael](https://github.com/tOWERoFjOY/world-of-witcher/blob/master/113_Zirael.xml)
 
-[Metadata for the "Night to Remember" release trailer for _Witcher 3: The Wild Hunt_](https://github.com/tOWERoFjOY/world-of-witcher/blob/master/113_Zirael.xml)
+[Metadata for the "Night to Remember" release trailer for _Witcher 3: The Wild Hunt_](https://github.com/tOWERoFjOY/world-of-witcher/blob/master/110_NightToRemember.xml)
+
+[_Ostatnie Zyczenie_, published in English as _The Last Wish_](https://github.com/tOWERoFjOY/world-of-witcher/blob/master/109_OstatnieZyczenie.xml)
+
+[Metadata of the Leshen](https://github.com/tOWERoFjOY/world-of-witcher/blob/master/108_Leshen.xml)
+
+[Metadata for the political map of the Northern Realms prior to _Witcher 2_](https://github.com/tOWERoFjOY/world-of-witcher/blob/master/107_NorthernRealms.xml)
+
+["No Place Like Home", a scene from _Witcher 3_ captured on Youtube](https://github.com/tOWERoFjOY/world-of-witcher/blob/master/105_NoPlaceLikeHome.xml)
+
+[Topographic map of Ard Skellige](https://github.com/tOWERoFjOY/world-of-witcher/blob/master/104_TopographicMapOfArdSkellig.xml)
+
+["Starry Night over the Pontar", a painting made by a character in _Witcher 3_](https://github.com/tOWERoFjOY/world-of-witcher/blob/master/102_StarryNightOverThePontar.xml)
+
 
 ![Ye Olde Monster.com, literally.](http://i.imgur.com/ndPGZEF.jpg)
