@@ -8,4 +8,6 @@ Below is a sampling of metadata records of what you can expect to find in the co
 
 [Metadata for Ciri's sword, Zirael](https://github.com/tOWERoFjOY/world-of-witcher/blob/master/113_Zirael.xml)
 
+[Metadata for the "Night to Remember" release trailer for _Witcher 3: The Wild Hunt_](https://github.com/tOWERoFjOY/world-of-witcher/blob/master/113_Zirael.xml)
+
 ![Ye Olde Monster.com, literally.](http://i.imgur.com/ndPGZEF.jpg)
