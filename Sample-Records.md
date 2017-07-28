@@ -22,5 +22,10 @@ Below is a sampling of metadata records of what you can expect to find in the co
 
 ["Starry Night over the Pontar", a painting made by a character in _Witcher 3_](https://github.com/tOWERoFjOY/world-of-witcher/blob/master/102_StarryNightOverThePontar.xml)
 
+[Metadata detailing Dandelion's heralded lute](https://github.com/tOWERoFjOY/world-of-witcher/blob/master/112_DandelionLute.xml)
+
+[Metadata of Geralt's Witcher medallion](https://github.com/tOWERoFjOY/world-of-witcher/blob/master/111_WitcherMedalian.xml)
+
+[Geralt's Mastercrafted Griffin Chest Armor](https://github.com/tOWERoFjOY/world-of-witcher/blob/master/103_MastercraftedGriffinChestArmor.xml)
 
 ![Ye Olde Monster.com, literally.](http://i.imgur.com/ndPGZEF.jpg)
