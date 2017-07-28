@@ -2,4 +2,4 @@ The World of Witcher collection draws on the entire Witcher universe, as it exis
 
 *Word version of this document: [Potential Audience](https://github.com/tOWERoFjOY/world-of-witcher/blob/master/WoW%20Audience.docx)*
 
-![An audience!](http://imgur.com/a/c484m)
+![An audience!](http://i.imgur.com/VlRs0fY.jpg)
